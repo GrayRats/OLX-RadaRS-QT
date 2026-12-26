@@ -1,0 +1,1582 @@
+{
+ "100": {
+  "name": "Аксессуары для музыкальных инструментов",
+  "path": "hobby-otdyh/muzykalnye-instrumenty/aksessuary-dlya-muzykalnyh-instrumentov",
+  "adverts": null,
+  "price_min": 500,
+  "price_max": 2000000,
+  "filters": [
+   {
+    "alias": "tip-aksessuary-dlya-muzykalnyh-instrumentov",
+    "label": "Тип",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 420,
+    "inUrl": 1,
+    "options": 7,
+    "sample": [
+     "аксессуары для гитар",
+     "гитарная аппаратура",
+     "гитарные комплектующие",
+     "аксессуары для ударных инструментов",
+     "аксессуары для клавишных инструментов",
+     "аксессуары для духовых инструментов"
+    ]
+   },
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "name": "Кошки",
+  "path": "zhivotnye/koshki",
+  "adverts": null,
+  "price_min": 100,
+  "price_max": 87000000,
+  "filters": [
+   {
+    "alias": "poroda-koshki",
+    "label": "Порода",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 11,
+    "inUrl": 1,
+    "options": 36,
+    "sample": [
+     "Абиссинская",
+     "Американский керл",
+     "Бенгальская",
+     "Британская длинношерстная",
+     "Британская короткошерстная",
+     "Бурманская короткошерстная"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "111": {
+  "name": "Фитнес и тренажеры",
+  "path": "hobby-otdyh/sport-otdyh/fitnes-trenazhery",
+  "adverts": null,
+  "price_min": 400,
+  "price_max": 1800000,
+  "filters": [
+   {
+    "alias": "tip-fitnes-i-trenazhery",
+    "label": "Тип",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 473,
+    "inUrl": 1,
+    "options": 8,
+    "sample": [
+     "беговые дорожки",
+     "велотренажеры",
+     "орбитреки и гребные тренажеры",
+     "силовые тренажеры",
+     "гантели, диски, грифы, замки",
+     "массажные обручи"
+    ]
+   },
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "112": {
+  "name": "Охота и рыбалка",
+  "path": "hobby-otdyh/sport-otdyh/ohota-rybalka",
+  "adverts": null,
+  "price_min": 10,
+  "price_max": 3500000,
+  "filters": [
+   {
+    "alias": "vid-ohota-i-rybalka",
+    "label": "Вид",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 465,
+    "inUrl": 1,
+    "options": 13,
+    "sample": [
+     "аксессуары для зимней рыбалки",
+     "катушки",
+     "лески (моно-, плетёные-)",
+     "надувные лодки и подвесные двигатели",
+     "ножи и точила",
+     "одежда, обувь"
+    ]
+   },
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "120": {
+  "name": "Горные велосипеды",
+  "path": "hobby-otdyh/velosipedy/gornye-velosipedy",
+  "adverts": null,
+  "price_min": 500,
+  "price_max": 1800000,
+  "filters": [
+   {
+    "alias": "tip-gornye",
+    "label": "Тип",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 451,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "с женской рамой",
+     "с мужской рамой"
+    ]
+   },
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "149": {
+  "name": "Отделка, ремонт",
+  "path": "uslugi/stroitelstvo-remont/otdelka-remont",
+  "adverts": null,
+  "price_min": 1,
+  "price_max": 100000000,
+  "filters": [
+   {
+    "alias": "vozmozhen-vyezd",
+    "label": "Возможен выезд",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 669,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "151": {
+  "name": "Услуги сантехника",
+  "path": "uslugi/stroitelstvo-remont/santehnika",
+  "adverts": null,
+  "price_min": 1,
+  "price_max": 100000000,
+  "filters": [
+   {
+    "alias": "vozmozhen-vyezd",
+    "label": "Возможен выезд",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 669,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "152": {
+  "name": "Услуги электрика",
+  "path": "uslugi/stroitelstvo-remont/elektrika",
+  "adverts": null,
+  "price_min": 1,
+  "price_max": 100000000,
+  "filters": [
+   {
+    "alias": "vozmozhen-vyezd",
+    "label": "Возможен выезд",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 669,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "172": {
+  "name": "Компьютерная техника",
+  "path": "uslugi/remont-obsluzhivanie-tehniki/remont-obsluzhivanie-kompyuternoy-tehniki",
+  "adverts": null,
+  "price_min": 100,
+  "price_max": 10000000,
+  "filters": [
+   {
+    "alias": "vozmozhen-vyezd",
+    "label": "Возможен выезд",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 669,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "173": {
+  "name": "Бытовая техника",
+  "path": "uslugi/remont-obsluzhivanie-tehniki/remont-ustanovka-bytovoy-tehniki",
+  "adverts": null,
+  "price_min": 1,
+  "price_max": 5000000,
+  "filters": [
+   {
+    "alias": "vozmozhen-vyezd",
+    "label": "Возможен выезд",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 669,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "216": {
+  "name": "Мобильные телефоны",
+  "path": "elektronika/telefony/mobilnye-telefony",
+  "adverts": null,
+  "price_min": 499,
+  "price_max": 2500000,
+  "filters": [
+   {
+    "alias": "proizvoditel-mobilnye-telefony",
+    "label": "Производитель",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 94,
+    "inUrl": 1,
+    "options": 152,
+    "sample": [
+     "Acer",
+     "AGM",
+     "AIEK",
+     "AirOn",
+     "Alcatel",
+     "AMOI"
+    ]
+   },
+   {
+    "alias": "platforma-mobilnye-telefony",
+    "label": "Платформа",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 96,
+    "inUrl": 1,
+    "options": 5,
+    "sample": [
+     "Android",
+     "BlackBerry OS",
+     "Symbian",
+     "Windows",
+     "Другая"
+    ]
+   },
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "255": {
+  "name": "Телевизоры",
+  "path": "elektronika/tv-i-video/televizory-plazmennye-paneli",
+  "adverts": null,
+  "price_min": 500,
+  "price_max": 2500000,
+  "filters": [
+   {
+    "alias": "proizvoditel-televizory-plazmennye-paneli",
+    "label": "Производитель",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 129,
+    "inUrl": 1,
+    "options": 128,
+    "sample": [
+     "3Q",
+     "Acer",
+     "AD NOTAM",
+     "AEG",
+     "AGATH",
+     "AIWA"
+    ]
+   },
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "268": {
+  "name": "Ноутбуки",
+  "path": "elektronika/computery/noutbuki",
+  "adverts": null,
+  "price_min": 999,
+  "price_max": 2100000,
+  "filters": [
+   {
+    "alias": "proizvoditel-noutbuki",
+    "label": "Производитель",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 143,
+    "inUrl": 1,
+    "options": 30,
+    "sample": [
+     "3Q",
+     "Другой",
+     "ASUS",
+     "Acer",
+     "Atary",
+     "Compaq"
+    ]
+   },
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "269": {
+  "name": "Мониторы",
+  "path": "elektronika/computery/monitory",
+  "adverts": null,
+  "price_min": 1000,
+  "price_max": 1300000,
+  "filters": [
+   {
+    "alias": "razmer-ekrana-monitory",
+    "label": "Диагональ экрана",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 252,
+    "inUrl": 1,
+    "options": 10,
+    "sample": [
+     "до 17''",
+     "17''",
+     "18''",
+     "19''",
+     "20''",
+     "21''"
+    ]
+   },
+   {
+    "alias": "proizvoditel-monitory",
+    "label": "Производитель",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 145,
+    "inUrl": 1,
+    "options": 45,
+    "sample": [
+     "Acer",
+     "Achieva",
+     "Alienware",
+     "AOC",
+     "Apple",
+     "ASUS"
+    ]
+   },
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "name": "Собаки",
+  "path": "zhivotnye/sobaki",
+  "adverts": null,
+  "price_min": 100,
+  "price_max": 1550000,
+  "filters": [
+   {
+    "alias": "poroda-sobaki",
+    "label": "Порода",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 10,
+    "inUrl": 1,
+    "options": 77,
+    "sample": [
+     "Акита",
+     "Аляскинский маламут",
+     "Американский бульдог",
+     "Английский бульдог",
+     "Бассет",
+     "Бельгийская овчарка"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "328": {
+  "name": "Кровати и матрасы",
+  "path": "dom-dacha/mebel-interer/krovati-matrasy",
+  "adverts": null,
+  "price_min": 250,
+  "price_max": 3200000,
+  "filters": [
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "329": {
+  "name": "Диваны и кресла",
+  "path": "dom-dacha/mebel-interer/divany-kresla",
+  "adverts": null,
+  "price_min": 10,
+  "price_max": 17000000,
+  "filters": [
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "33": {
+  "name": "Коляски",
+  "path": "detyam/kolyaski",
+  "adverts": null,
+  "price_min": 500,
+  "price_max": 1700000,
+  "filters": [
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "330": {
+  "name": "Кухонные гарнитуры",
+  "path": "dom-dacha/mebel-interer/kuhonnye-garnitury",
+  "adverts": null,
+  "price_min": 100,
+  "price_max": 1500000,
+  "filters": [
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "337": {
+  "name": "Шкафы и комоды",
+  "path": "dom-dacha/mebel-interer/shkafy-komody",
+  "adverts": null,
+  "price_min": 111,
+  "price_max": 5000000,
+  "filters": [
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "34": {
+  "name": "Автокресла",
+  "path": "detyam/avtokresla",
+  "adverts": null,
+  "price_min": 500,
+  "price_max": 400000,
+  "filters": [
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "341": {
+  "name": "Двери",
+  "path": "dom-dacha/remont-stroitelstvo/dveri",
+  "adverts": null,
+  "price_min": 35,
+  "price_max": 1110000,
+  "filters": [
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "342": {
+  "name": "Окна и балконы",
+  "path": "dom-dacha/remont-stroitelstvo/okna-balkony",
+  "adverts": null,
+  "price_min": 50,
+  "price_max": 1350000,
+  "filters": [
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "343": {
+  "name": "Инструменты",
+  "path": "dom-dacha/remont-stroitelstvo/instrumenty",
+  "adverts": null,
+  "price_min": 20,
+  "price_max": 1948800,
+  "filters": [
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "346": {
+  "name": "Сантехника",
+  "path": "dom-dacha/remont-stroitelstvo/santehnika-dlya-doma-i-dachi",
+  "adverts": null,
+  "price_min": 59,
+  "price_max": 800000,
+  "filters": [
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "347": {
+  "name": "Электрика",
+  "path": "dom-dacha/remont-stroitelstvo/elektrika-dlya-doma-i-dachi",
+  "adverts": null,
+  "price_min": 20,
+  "price_max": 2000000,
+  "filters": [
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "35": {
+  "name": "Игрушки",
+  "path": "detyam/igrushki",
+  "adverts": null,
+  "price_min": 10,
+  "price_max": 350000,
+  "filters": [
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "tip-detskie-igrushki",
+    "label": "Тип",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 243,
+    "inUrl": 1,
+    "options": 14,
+    "sample": [
+     "Конструкторы",
+     "Интерактивные игрушки",
+     "Детское оружие",
+     "Мягкие игрушки",
+     "Радиоуправляемые игрушки",
+     "Развивающие и обучающие"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "350": {
+  "name": "Стройматериалы",
+  "path": "dom-dacha/remont-stroitelstvo/stroymaterialy",
+  "adverts": null,
+  "price_min": 5,
+  "price_max": 5000000,
+  "filters": [
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "387": {
+  "name": "Станки",
+  "path": "biznes/oborudovanie-tehnika/stanki",
+  "adverts": null,
+  "price_min": 620,
+  "price_max": 56000000,
+  "filters": [
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "397": {
+  "name": "Строительное оборудование",
+  "path": "biznes/oborudovanie-tehnika/stroitelnoe-oborudovanie",
+  "adverts": null,
+  "price_min": 120,
+  "price_max": 80000000,
+  "filters": [
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "40": {
+  "name": "Одежда для девочек",
+  "path": "detyam/detskaya-odezhda/odezhda-dlya-devochek",
+  "adverts": null,
+  "price_min": 95,
+  "price_max": 350000,
+  "filters": [
+   {
+    "alias": "tip-odezhda-dlya-devochek",
+    "label": "Тип одежды",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 229,
+    "inUrl": 1,
+    "options": 10,
+    "sample": [
+     "Брюки, шорты, джинсы",
+     "Кофты и футболки",
+     "Верхняя одежда",
+     "Комбинезоны и боди",
+     "Платья и юбки",
+     "Пижамы"
+    ]
+   },
+   {
+    "alias": "vozrast-rebenka",
+    "label": "Возраст",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 230,
+    "inUrl": 1,
+    "options": 10,
+    "sample": [
+     "0-6 мес.",
+     "6-12 мес.",
+     "1-2 года",
+     "3-4 года",
+     "5-6 лет",
+     "7-8 лет"
+    ]
+   },
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "name": "Кофеварки и кофемашины",
+  "path": "elektronika/tehnika-dlya-kuhni/kofevarki-kofemashiny",
+  "adverts": null,
+  "price_min": 500,
+  "price_max": 6000000,
+  "filters": [
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "tip-kofevarki-i-kofemashiny",
+    "label": "Тип",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 139,
+    "inUrl": 1,
+    "options": 4,
+    "sample": [
+     "капельные",
+     "эспрессо",
+     "комбинированные",
+     "электротурки"
+    ]
+   },
+   {
+    "alias": "proizvoditel-kofevarki-i-kofemashiny",
+    "label": "Производитель",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 140,
+    "inUrl": 1,
+    "options": 183,
+    "sample": [
+     "Adler",
+     "AEG",
+     "Akai",
+     "Animo",
+     "Aresa",
+     "Ariete"
+    ]
+   },
+   {
+    "alias": "ispolzuemyy-kofe-kofevarki-i-kofemashiny",
+    "label": "Используемый кофе",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 264,
+    "inUrl": 1,
+    "options": 4,
+    "sample": [
+     "для зернового кофе",
+     "для молотого кофе",
+     "для чалды",
+     "для капсульного кофе"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "560": {
+  "name": "Строительные инструменты",
+  "path": "prokat-i-arenda/prokat-tovarov/prokat-stroitelnyh-instrumentov",
+  "adverts": null,
+  "price_min": 1,
+  "price_max": 900000,
+  "filters": [
+   {
+    "alias": "vozmozhen-vyezd",
+    "label": "Возможен выезд",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 669,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "59": {
+  "name": "Женская одежда",
+  "path": "lichnye-vezchi/odezhda/zhenskaya-odezhda",
+  "adverts": null,
+  "price_min": 15,
+  "price_max": 7500000,
+  "filters": [
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "razmer-odezhdy-zhenskaya-odezhda",
+    "label": "Размер одежды",
+    "type": "range",
+    "htmlType": "integer",
+    "paramId": 639,
+    "inUrl": 0,
+    "options": 0,
+    "sample": []
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "62": {
+  "name": "Мужская одежда",
+  "path": "lichnye-vezchi/odezhda/muzhskaya-odezhda",
+  "adverts": null,
+  "price_min": 30,
+  "price_max": 1000000,
+  "filters": [
+   {
+    "alias": "razmer-odezhdy-muzhskaya-odezhda",
+    "label": "Размер одежды",
+    "type": "range",
+    "htmlType": "integer",
+    "paramId": 640,
+    "inUrl": 0,
+    "options": 0,
+    "sample": []
+   },
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "64": {
+  "name": "Женская обувь",
+  "path": "lichnye-vezchi/obuv/zhenskaya-obuv",
+  "adverts": null,
+  "price_min": 100,
+  "price_max": 750000,
+  "filters": [
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "razmer-obuvi-zhenskaya-obuv",
+    "label": "Размер обуви",
+    "type": "range",
+    "htmlType": "integer",
+    "paramId": 232,
+    "inUrl": 0,
+    "options": 0,
+    "sample": []
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "65": {
+  "name": "Мужская обувь",
+  "path": "lichnye-vezchi/obuv/muzhskaya-obuv",
+  "adverts": null,
+  "price_min": 500,
+  "price_max": 500000,
+  "filters": [
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "razmer-obuvi-muzhskaya-obuv",
+    "label": "Размер обуви",
+    "type": "range",
+    "htmlType": "integer",
+    "paramId": 629,
+    "inUrl": 0,
+    "options": 0,
+    "sample": []
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "653": {
+  "name": "Настольные компьютеры, моноблоки, серверы",
+  "path": "elektronika/computery/nastolnye-kompyutery-monobloki-servery",
+  "adverts": null,
+  "price_min": 500,
+  "price_max": 7100000,
+  "filters": [
+   {
+    "alias": "tip-nastolnye-kompyutery-monobloki-servery",
+    "label": "Тип",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 637,
+    "inUrl": 1,
+    "options": 5,
+    "sample": [
+     "в комплекте с монитором",
+     "миникомпьютеры",
+     "моноблоки",
+     "системные блоки",
+     "серверы"
+    ]
+   },
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "666": {
+  "name": "Телефоны и гаджеты",
+  "path": "uslugi/remont-obsluzhivanie-tehniki/remont-telefonov-gadzhetov",
+  "adverts": null,
+  "price_min": 500,
+  "price_max": 1200000,
+  "filters": [
+   {
+    "alias": "vozmozhen-vyezd",
+    "label": "Возможен выезд",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 669,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "667": {
+  "name": "Стиральные машины",
+  "path": "uslugi/remont-obsluzhivanie-tehniki/remont-stiralnyh-mashin",
+  "adverts": null,
+  "price_min": 2,
+  "price_max": 1000000,
+  "filters": [
+   {
+    "alias": "vozmozhen-vyezd",
+    "label": "Возможен выезд",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 669,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ },
+ "777": {
+  "name": "Спецтехника",
+  "path": "prokat-i-arenda/spetstekhnika",
+  "adverts": null,
+  "price_min": 1,
+  "price_max": 48000000,
+  "filters": []
+ },
+ "778": {
+  "name": "Аренда авто",
+  "path": "prokat-i-arenda/arenda-avto",
+  "adverts": null,
+  "price_min": 1,
+  "price_max": 30000000,
+  "filters": []
+ },
+ "782": {
+  "name": "Смартфоны",
+  "path": "apple/iphones",
+  "adverts": null,
+  "price_min": 99,
+  "price_max": 1500000,
+  "filters": []
+ },
+ "8": {
+  "name": "Плиты",
+  "path": "elektronika/tehnika-dlya-kuhni/plity",
+  "adverts": null,
+  "price_min": 1000,
+  "price_max": 1700000,
+  "filters": [
+   {
+    "alias": "tip-plity",
+    "label": "Тип плиты",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 265,
+    "inUrl": 1,
+    "options": 5,
+    "sample": [
+     "кухонные плиты",
+     "компактные плиты без духовки",
+     "компактные плиты с духовкой",
+     "варочные поверхности",
+     "компактные плиты"
+    ]
+   },
+   {
+    "alias": "tip-varochnoy-poverhnosti-plity",
+    "label": "Тип варочной поверхности",
+    "type": "selectbox",
+    "htmlType": "string",
+    "paramId": 266,
+    "inUrl": 1,
+    "options": 3,
+    "sample": [
+     "газовые",
+     "электрические",
+     "комбинированные"
+    ]
+   },
+   {
+    "alias": "sostoyanie",
+    "label": "Состояние",
+    "type": "radio",
+    "htmlType": "string",
+    "paramId": 205,
+    "inUrl": 1,
+    "options": 2,
+    "sample": [
+     "Б/у",
+     "Новый"
+    ]
+   },
+   {
+    "alias": "vozmozhna-dostavka",
+    "label": "Возможна доставка",
+    "type": "check",
+    "htmlType": "boolean",
+    "paramId": 668,
+    "inUrl": 0,
+    "options": 1,
+    "sample": [
+     "Да"
+    ]
+   }
+  ]
+ }
+}
